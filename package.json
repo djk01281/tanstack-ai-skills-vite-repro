@@ -1,0 +1,14 @@
+{
+  "name": "tanstack-ai-skills-vite-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@8.15.6",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@tanstack/ai-skills": "1.0.7",
+    "vite": "8.4.2"
+  }
+}
