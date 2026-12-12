@@ -4,10 +4,15 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  '@tanstack/ai-skills@1.0.7':
+    hash: rnghwlbwb3jywxs4bac3eu7ct4
+    path: patches/@tanstack__ai-skills@1.0.7.patch
+
 dependencies:
   '@tanstack/ai-skills':
     specifier: 1.0.7
-    version: 1.0.7(@tanstack/ai@1.13.1)(zod@4.6.7)
+    version: 1.0.7(patch_hash=rnghwlbwb3jywxs4bac3eu7ct4)(@tanstack/ai@1.13.1)(zod@4.6.7)
   vite:
     specifier: 8.4.2
     version: 8.4.2
@@ -192,7 +197,7 @@ packages:
       '@tanstack/devtools-event-client': 0.4.4
     dev: false
 
-  /@tanstack/ai-skills@1.0.7(@tanstack/ai@1.13.1)(zod@4.6.7):
+  /@tanstack/ai-skills@1.0.7(patch_hash=rnghwlbwb3jywxs4bac3eu7ct4)(@tanstack/ai@1.13.1)(zod@4.6.7):
     resolution: {integrity: sha512-QfB+QaKNaWttk2dBF3k3A5691ivTDm+Si/m7WQyB4RoI5XVKQEMCVIbIcs1gPbcYTw75hYYpCcuBCMJ0n3k5RQ==}
     engines: {node: '>=18'}
     peerDependencies:
@@ -209,6 +214,7 @@ packages:
       '@tanstack/ai': 1.13.1(zod@4.6.7)
       zod: 4.6.7
     dev: false
+    patched: true
 
   /@tanstack/ai-utils@1.1.0:
     resolution: {integrity: sha512-li47v/794azVLourgteS/+jjH/ZF+cIp/3RMVA1VybtKAFiMy3ZGxREU10OzfUghMzYLdfpK2l6ahvlWxNVHug==}

@@ -10,5 +10,10 @@
   "dependencies": {
     "@tanstack/ai-skills": "1.0.7",
     "vite": "8.4.2"
+  },
+  "pnpm": {
+    "patchedDependencies": {
+      "@tanstack/ai-skills@1.0.7": "patches/@tanstack__ai-skills@1.0.7.patch"
+    }
   }
 }

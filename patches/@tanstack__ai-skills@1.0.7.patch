@@ -1,0 +1,13 @@
+diff --git a/dist/esm/node/index.js b/dist/esm/node/index.js
+index 933f5b9b3c1c6ec9b35342dbc24b3ac4ed5ca062..85f85789c80956acd534542e317ef2ddcaa60b48 100644
+--- a/dist/esm/node/index.js
++++ b/dist/esm/node/index.js
+@@ -190,7 +190,7 @@ function skillsCatalogPlugin(options = {}) {
+ 			if (id !== resolved) return void 0;
+ 			const catalog = await generateCatalog(dir, { maxDepth: options.maxDepth });
+ 			if (typeof this.addWatchFile === "function") for (const r of Array.isArray(dir) ? dir : [dir]) for (const d of await walkSkillDirs(nodeLister, r, { maxDepth: options.maxDepth })) this.addWatchFile(join(d.dir, "SKILL.md"));
+-			return `export const catalog = ${JSON.stringify(catalog)} as const\n`;
++			return `export const catalog = ${JSON.stringify(catalog)}\n`;
+ 		}
+ 	};
+ }
